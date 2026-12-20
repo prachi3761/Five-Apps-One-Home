@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>Northstar — One home for the studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-view="home" aria-label="Northstar home">
+        <span class="brand-mark">n.</span><span>northstar<span class="brand-dot">.</span></span>
+      </a>
+      <div class="workspace-switch"><span class="workspace-avatar">S</span><span><b>Studio North</b><small>Workspace</small></span><span class="chevron">⌄</span></div>
+      <div class="nav-label">WORKSPACE</div>
+      <nav id="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="home"><span class="nav-icon">⌂</span>Home</button>
+        <button class="nav-item" data-view="projects"><span class="nav-icon">▦</span>Projects <span class="nav-count">3</span></button>
+        <button class="nav-item" data-view="clients"><span class="nav-icon">◎</span>Clients <span class="nav-count">3</span></button>
+        <button class="nav-item" data-view="finance"><span class="nav-icon">↗</span>Finance</button>
+        <button class="nav-item" data-view="hiring"><span class="nav-icon">♧</span>Hiring</button>
+        <button class="nav-item" data-view="sales"><span class="nav-icon">⌁</span>Sales</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <button class="nav-item" data-view="design"><span class="nav-icon">◈</span>Design system</button>
+        <div class="profile">
+          <div class="avatar avatar-purple" id="profile-avatar">AK</div>
+          <span><b id="profile-name">Alex Kim</b><small id="profile-role">Studio manager</small></span>
+          <button class="more-btn" aria-label="Profile options">···</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" aria-label="Toggle navigation">☰</button>
+        <div class="breadcrumb"><span>Studio North</span><span>/</span><b id="crumb">Home</b></div>
+        <div class="top-actions">
+          <label class="role-switch"><span>View as</span><select id="role-select" aria-label="Choose role"><option value="manager">Studio manager</option><option value="editor">Editor</option></select></label>
+          <button class="icon-btn" id="theme-toggle" aria-label="Toggle theme" title="Toggle light/dark theme">◐</button>
+          <div class="avatar avatar-purple small-avatar" id="top-avatar">AK</div>
+        </div>
+      </header>
+
+      <section class="page" id="page-home">
+        <div class="page-heading">
+          <div><div class="eyebrow">FRIDAY, 20 NOVEMBER 2026 <span class="live-dot"></span> LIVE WORKSPACE</div><h1 id="home-greeting">Good morning, Alex <span class="wave">✳</span></h1><p class="subheading">Here’s what needs your attention across the studio today.</p></div>
+          <button class="button button-secondary" data-view="clients">＋ Add update</button>
+        </div>
+        <div class="metric-grid">
+          <article class="metric-card"><div class="metric-top"><span>Active projects</span><span class="metric-icon indigo">▦</span></div><strong id="metric-active-projects">03</strong><small>Across 3 clients</small></article>
+          <article class="metric-card"><div class="metric-top"><span>Waiting on client</span><span class="metric-icon amber">◷</span></div><strong id="metric-wait-client">02</strong><small>Across studio accounts</small></article>
+          <article class="metric-card"><div class="metric-top"><span>Waiting on us</span><span class="metric-icon rose">↗</span></div><strong id="metric-wait-us">03</strong><small>Studio-owned next steps</small></article>
+          <article class="metric-card"><div class="metric-top"><span>Revenue to collect</span><span class="metric-icon green">₹</span></div><strong id="metric-finance">₹4.8L</strong><small>4 invoices outstanding</small></article>
+        </div>
+
+        <div class="section-heading"><div><h2>Today’s priorities</h2><p>One view of the work that needs a decision or a next step.</p></div><span class="text-link">Fri, 20 Nov <span>⌄</span></span></div>
+        <div class="home-grid">
+          <section class="panel priority-panel">
+            <div class="panel-heading"><div><h3>Needs your attention</h3><p>Prioritised across all five areas</p></div><span class="count-pill">5 items</span></div>
+            <div class="attention-list" id="attention-list">
+              <article class="attention-item"><span class="priority-mark mark-rose">!</span><div class="attention-copy"><div class="attention-title">Approve final homepage direction <span class="status status-wait-us">Waiting on us</span></div><p>Project · Acme Studio · Due today</p></div><span class="owner-mini">AK</span></article>
+              <article class="attention-item"><span class="priority-mark mark-amber">₹</span><div class="attention-copy"><div class="attention-title">Invoice INV-204 is 12 days overdue <span class="status status-wait-client">Waiting on client</span></div><p>Finance · Acme Studio · ₹1,20,000</p></div><span class="owner-mini">RS</span></article>
+              <article class="attention-item"><span class="priority-mark mark-blue">↗</span><div class="attention-copy"><div class="attention-title">Send shortlist for Senior Designer <span class="status status-wait-us">Waiting on us</span></div><p>Hiring · Internal · 4 candidates ready</p></div><span class="owner-mini">JM</span></article>
+              <article class="attention-item"><span class="priority-mark mark-purple">◎</span><div class="attention-copy"><div class="attention-title">Confirm campaign launch date <span class="status status-wait-client">Waiting on client</span></div><p>Sales · Northwind Telecom · Follow-up today</p></div><span class="owner-mini">AK</span></article>
+              <article class="attention-item"><span class="priority-mark mark-green">▦</span><div class="attention-copy"><div class="attention-title">Upload revised product photography <span class="status status-wait-us">Waiting on us</span></div><p>Project · Bloom Skincare · 2 assets</p></div><span class="owner-mini">PS</span></article>
+            </div>
+            <button class="button button-ghost full-button" data-view="projects">View all priorities <span>→</span></button>
+          </section>
+          <section class="panel split-panel">
+            <div class="panel-heading"><div><h3>What’s waiting?</h3><p>Know where the next move sits.</p></div></div>
+            <div class="waiting-block">
+              <div class="waiting-head"><span class="waiting-dot client-dot"></span><b>Waiting on client</b><strong id="split-wait-client">02</strong></div>
+              <div class="progress-track"><span class="progress-client" id="bar-wait-client"></span></div>
+              <p>Feedback, approvals or information needed to move forward.</p>
+              <a href="#" data-view="clients" class="inline-link">Review client follow-ups →</a>
+            </div>
+            <div class="waiting-block">
+              <div class="waiting-head"><span class="waiting-dot us-dot"></span><b>Waiting on us</b><strong id="split-wait-us">03</strong></div>
+              <div class="progress-track"><span class="progress-us" id="bar-wait-us"></span></div>
+              <p>Tasks and deliverables the studio needs to complete.</p>
+              <a href="#" data-view="projects" class="inline-link">See our next actions →</a>
+            </div>
+            <div class="mini-note"><span>✦</span><div><b>Client call in 10 minutes</b><small>Acme Studio · Your briefing is ready</small></div><button class="button button-primary button-small" data-view="client-call">Open brief</button></div>
+          </section>
+        </div>
+        <div class="section-heading lower-heading"><div><h2>Across the studio</h2><p>A quick pulse from each workspace.</p></div><span class="muted-caption">Updated just now</span></div>
+        <div class="module-grid">
+          <article class="module-card"><div class="module-icon indigo">▦</div><div><b>Projects</b><strong>12 active</strong><small>3 due this week</small></div><span class="module-arrow">↗</span></article>
+          <article class="module-card"><div class="module-icon amber">₹</div><div><b>Finance</b><strong>₹4.8L due</strong><small>4 open invoices</small></div><span class="module-arrow">↗</span></article>
+          <article class="module-card"><div class="module-icon purple">♧</div><div><b>Hiring</b><strong>7 candidates</strong><small>2 interviews today</small></div><span class="module-arrow">↗</span></article>
+          <article class="module-card"><div class="module-icon green">⌁</div><div><b>Sales</b><strong>₹18.2L pipeline</strong><small>5 active opportunities</small></div><span class="module-arrow">↗</span></article>
+        </div>
+      </section>
+
+      <section class="page hidden" id="page-client-call">
+        <div class="page-heading"><div><div class="eyebrow">CLIENTS / ACME STUDIO / MEETING BRIEF</div><h1>Before the client call</h1><p class="subheading">Everything you need for your 10-minute prep, in one place.</p></div><span class="meeting-pill"><span class="live-dot"></span> CALL IN 10 MIN</span></div>
+        <div class="client-hero">
+          <div class="client-identity"><div class="client-logo" id="brief-initial">A</div><div><h2 id="brief-client-name">Acme Studio</h2><p id="brief-client-contact">Brand & digital · Priya Shah, Marketing Director</p><div class="client-meta"><span id="brief-client-email">✉ priya@acmestudio.example</span><span id="brief-since">◷ Account since Mar 2024</span></div></div></div>
+          <div class="health-score"><span>ACCOUNT HEALTH</span><strong><em id="brief-health" style="font-style:normal">82</em><span>/100</span></strong><small class="positive" id="brief-health-label">↗ Healthy relationship</small></div>
+        </div>
+        <section class="message-banner">
+          <div class="message-label"><span class="message-icon">“</span><div><b>THE LAST THING THE CLIENT SAID</b><small id="brief-message-meta">Priya Shah · Yesterday at 4:42 PM · Email</small></div></div>
+          <blockquote id="brief-client-message">“The new homepage direction is close. Could you make the opening headline feel a little more confident and share one option with the revised product photography before our review?”</blockquote>
+          <div class="message-footer"><span class="muted-caption">This message:</span><span id="brief-message-status" class="status status-wait-us">Waiting on us</span><span class="wait-counts" id="brief-wait-counts"></span></div>
+        </section>
+        <div class="section-heading"><div><h2>Account at a glance</h2><p>Relevant context from every workspace.</p></div><span class="muted-caption" id="brief-areas">5 connected areas</span></div>
+        <div class="client-summary-grid" id="brief-grid"></div>
+        <div class="section-heading"><div><h2>Call agenda</h2><p>Suggested talking points based on open work.</p></div></div>
+        <section class="panel agenda-panel" id="brief-agenda"></section>
+      </section>
+
+      <section class="page hidden" id="page-projects">
+        <div class="page-heading"><div><div class="eyebrow">WORKSPACE / DELIVERY</div><h1>Projects</h1><p class="subheading">Keep delivery moving and make ownership clear.</p></div><button class="button button-primary">＋ New project</button></div>
+        <div class="metric-grid three"><article class="metric-card"><span>Active projects</span><strong>03</strong><small>Across 3 clients</small></article><article class="metric-card"><span>Due this week</span><strong>03</strong><small>2 need a next step</small></article><article class="metric-card"><span>Waiting on us</span><strong>02</strong><small>Studio-owned actions</small></article></div>
+        <div class="section-heading"><div><h2>Project tracker</h2><p>Current delivery and next actions.</p></div><input class="search-input compact-search" placeholder="⌕  Search projects" data-table-search="projects"></div>
+        <div class="panel table-panel"><table><thead><tr><th>PROJECT</th><th>CLIENT</th><th>OWNER</th><th>STATUS</th><th>NEXT MILESTONE</th></tr></thead><tbody id="projects-rows"><tr><td><b>Website refresh</b><small>Homepage and product pages</small></td><td>Acme Studio</td><td>Alex Kim</td><td><span class="status status-wait-us">In progress</span></td><td>Homepage direction · Today</td></tr><tr><td><b>Winter campaign</b><small>Creative and rollout</small></td><td>Northwind Telecom</td><td>Priya S.</td><td><span class="status status-wait-client">Client review</span></td><td>Campaign approval · 22 Nov</td></tr><tr><td><b>Product photography</b><small>New product collection</small></td><td>Bloom Skincare</td><td>Alex Kim</td><td><span class="status status-wait-us">In progress</span></td><td>Upload revised assets · Today</td></tr></tbody></table></div>
+      </section>
+
+      <section class="page hidden" id="page-clients">
+        <div class="page-heading"><div><div class="eyebrow">WORKSPACE / RELATIONSHIPS</div><h1>Clients</h1><p class="subheading">Relationships, updates and the next conversation.</p></div><button class="button button-primary">＋ Add client</button></div>
+        <div class="metric-grid three"><article class="metric-card"><span>Active accounts</span><strong>03</strong><small>Across the studio</small></article><article class="metric-card"><span>Need a reply</span><strong>03</strong><small>Feedback or approvals</small></article><article class="metric-card"><span>Calls today</span><strong>01</strong><small>Next: Acme in 10 min</small></article></div>
+        <div class="section-heading"><div><h2>Client directory</h2><p>Open an account to prepare for a conversation.</p></div></div>
+        <div class="client-list"><button class="client-row" data-view="client-call" data-client="Acme Studio"><span class="client-logo small-logo">A</span><span><b>Acme Studio</b><small>Priya Shah · Brand & digital</small></span><span class="status status-wait-us">Call in 10 min</span><span>→</span></button><button class="client-row" data-view="client-call" data-client="Bloom Skincare"><span class="client-logo small-logo bloom">B</span><span><b>Bloom Skincare</b><small>Rhea Mehta · Consumer</small></span><span class="status status-wait-client">Awaiting feedback</span><span>→</span></button><button class="client-row" data-view="client-call" data-client="Northwind Telecom"><span class="client-logo small-logo north">N</span><span><b>Northwind Telecom</b><small>Dev Malhotra · Telecom</small></span><span class="status status-neutral">On track</span><span>→</span></button></div>
+      </section>
+
+      <section class="page hidden" id="page-finance">
+        <div class="page-heading"><div><div class="eyebrow">WORKSPACE / OPERATIONS</div><h1>Finance</h1><p class="subheading">A clear view of billing, collections and cash flow.</p></div><button class="button button-primary">＋ New invoice</button></div>
+        <div class="metric-grid three"><article class="metric-card"><span>Outstanding</span><strong>₹4.8L</strong><small>4 invoices</small></article><article class="metric-card"><span>Collected this month</span><strong>₹8.2L</strong><small class="positive">↗ 12% vs last month</small></article><article class="metric-card"><span>Overdue</span><strong>₹1.2L</strong><small>Acme Studio · 12 days</small></article></div>
+        <div class="section-heading"><div><h2>Recent invoices</h2><p>Keep payment follow-ups visible.</p></div></div>
+        <div class="panel table-panel"><table><thead><tr><th>INVOICE</th><th>CLIENT</th><th>AMOUNT</th><th>DUE DATE</th><th>STATUS</th></tr></thead><tbody id="finance-rows"><tr><td><b>INV-204</b><small>Website refresh · 01 Nov</small></td><td>Acme Studio</td><td>₹1,20,000</td><td>08 Nov</td><td><span class="status status-wait-client">Overdue</span></td></tr><tr><td><b>INV-218</b><small>Winter campaign · 12 Nov</small></td><td>Northwind Telecom</td><td>₹2,40,000</td><td>28 Nov</td><td><span class="status status-neutral">Pending</span></td></tr><tr><td><b>INV-221</b><small>Monthly retainer</small></td><td>Bloom Skincare</td><td>₹85,000</td><td>30 Nov</td><td><span class="status status-wait-us">Draft</span></td></tr></tbody></table></div>
+      </section>
+
+      <section class="page hidden" id="page-hiring">
+        <div class="page-heading"><div><div class="eyebrow">WORKSPACE / PEOPLE</div><h1>Hiring</h1><p class="subheading">Move great candidates through a thoughtful process.</p></div><button class="button button-primary">＋ Add candidate</button></div>
+        <div class="metric-grid three"><article class="metric-card"><span>Open roles</span><strong>03</strong><small>Design, content and accounts</small></article><article class="metric-card"><span>In pipeline</span><strong>07</strong><small>Across 3 roles</small></article><article class="metric-card"><span>Interviews today</span><strong>02</strong><small>Next at 2:30 PM</small></article></div>
+        <div class="section-heading"><div><h2>Candidate pipeline</h2><p>Current stage and next action.</p></div></div>
+        <div class="panel table-panel"><table><thead><tr><th>CANDIDATE</th><th>ROLE</th><th>STAGE</th><th>OWNER</th><th>NEXT STEP</th></tr></thead><tbody id="hiring-rows"><tr><td><b>Maya Thomas</b><small>maya.t@example.com</small></td><td>Senior Designer</td><td><span class="status status-wait-us">Portfolio review</span></td><td>J. Mehta</td><td>Send shortlist today</td></tr><tr><td><b>Samir Khan</b><small>samir.k@example.com</small></td><td>Brand Designer</td><td><span class="status status-wait-client">Client feedback</span></td><td>Alex Kim</td><td>Schedule interview</td></tr><tr><td><b>Leena Roy</b><small>leena.r@example.com</small></td><td>Account Manager</td><td><span class="status status-neutral">Interview</span></td><td>R. Shah</td><td>Today · 2:30 PM</td></tr></tbody></table></div>
+      </section>
+
+      <section class="page hidden" id="page-sales">
+        <div class="page-heading"><div><div class="eyebrow">WORKSPACE / GROWTH</div><h1>Sales</h1><p class="subheading">See the opportunities that can move the studio forward.</p></div><button class="button button-primary">＋ Add opportunity</button></div>
+        <div class="metric-grid three"><article class="metric-card"><span>Pipeline value</span><strong>₹18.2L</strong><small>5 active opportunities</small></article><article class="metric-card"><span>Weighted forecast</span><strong>₹9.4L</strong><small>Based on deal stage</small></article><article class="metric-card"><span>Follow-ups due</span><strong>02</strong><small>Both need a client reply</small></article></div>
+        <div class="section-heading"><div><h2>Opportunities</h2><p>Next action and deal momentum.</p></div></div>
+        <div class="panel table-panel"><table><thead><tr><th>OPPORTUNITY</th><th>CLIENT</th><th>VALUE</th><th>STAGE</th><th>NEXT ACTION</th></tr></thead><tbody id="sales-rows"><tr><td><b>Q1 campaign expansion</b><small>Integrated campaign</small></td><td>Acme Studio</td><td>₹6,50,000</td><td><span class="status status-wait-client">Proposal sent</span></td><td>Follow up today</td></tr><tr><td><b>Annual brand refresh</b><small>Strategy and identity</small></td><td>Northwind Telecom</td><td>₹8,20,000</td><td><span class="status status-neutral">Discovery</span></td><td>Book discovery call</td></tr><tr><td><b>Social content retainer</b><small>6-month engagement</small></td><td>Bloom Skincare</td><td>₹3,50,000</td><td><span class="status status-wait-us">Negotiation</span></td><td>Share revised scope</td></tr></tbody></table></div>
+      </section>
+
+      <section class="page hidden" id="page-design">
+        <div class="page-heading"><div><div class="eyebrow">FOUNDATIONS / COMPONENT LIBRARY</div><h1>Design system</h1><p class="subheading">A shared visual language for every Northstar workspace.</p></div><span class="version-pill">NORTHSTAR UI · 1.0</span></div>
+        <section class="panel design-section"><div class="panel-heading"><div><h3>Colour tokens</h3><p>Functional colours with accessible contrast.</p></div></div><div class="swatch-grid"><div><span class="swatch swatch-ink"></span><b>Ink</b><small>#172235 · Text</small></div><div><span class="swatch swatch-brand"></span><b>Brand</b><small>#635BDB · Primary</small></div><div><span class="swatch swatch-mint"></span><b>Mint</b><small>#DDF5EC · Success</small></div><div><span class="swatch swatch-amber"></span><b>Amber</b><small>#FFF0D5 · Waiting</small></div><div><span class="swatch swatch-rose"></span><b>Rose</b><small>#FCE5E8 · Attention</small></div><div><span class="swatch swatch-surface"></span><b>Surface</b><small>#FFFFFF · Cards</small></div></div></section>
+        <section class="panel design-section"><div class="panel-heading"><div><h3>Type scale & spacing</h3><p>Manrope for headings, DM Sans for interface text.</p></div></div><div class="type-samples"><div><span>Display · 32 / 800</span><strong class="sample-display">Make work flow.</strong></div><div><span>Heading · 20 / 700</span><strong class="sample-heading">Section heading</strong></div><div><span>Body · 14 / 400</span><p>Readable body text for daily work and decisions.</p></div><div><span>Caption · 12 / 500</span><small>Supporting details and metadata</small></div></div><div class="spacing-samples"><div><i style="width:4px"></i><span>4</span></div><div><i style="width:8px"></i><span>8</span></div><div><i style="width:16px"></i><span>16</span></div><div><i style="width:24px"></i><span>24</span></div><div><i style="width:32px"></i><span>32</span></div></div></section>
+        <section class="panel design-section"><div class="panel-heading"><div><h3>Core components</h3><p>Reusable patterns used across the app.</p></div></div><div class="component-grid">
+          <div class="component-demo"><label>BUTTON</label><button class="button button-primary">Primary action</button><button class="button button-secondary">Secondary</button></div>
+          <div class="component-demo"><label>INPUT</label><input class="search-input" placeholder="Search anything…"><small>Helper text goes here</small></div>
+          <div class="component-demo"><label>STATUS TAG</label><div class="tag-row"><span class="status status-wait-us">Waiting on us</span><span class="status status-wait-client">Waiting on client</span><span class="status status-neutral">On track</span></div></div>
+          <div class="component-demo"><label>CARD</label><div class="sample-card"><small>ACTIVE PROJECTS</small><strong>12</strong><span class="positive">↗ 2 this week</span></div></div>
+          <div class="component-demo"><label>TABS</label><div class="sample-tabs"><b>Overview</b><span>Activity</span><span>Files</span></div></div>
+          <div class="component-demo"><label>TABLE ROW</label><div class="sample-table-row"><b>Website refresh</b><span class="status status-wait-us">In progress</span></div></div>
+          <div class="component-demo"><label>EMPTY STATE</label><div class="empty-demo"><span>◇</span><b>Nothing here yet</b><small>New updates will appear here.</small></div></div>
+          <div class="component-demo"><label>ALERT</label><div class="alert-demo"><b>Heads up</b><span>Invoice INV-204 needs a follow-up.</span></div></div>
+        </div></section>
+      </section>
+      <footer class="footer"><span>Northstar workspace</span><span>Thoughtfully connected work · <span id="year">2026</span></span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

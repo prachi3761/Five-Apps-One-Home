@@ -1,0 +1,372 @@
+{
+  "asOf": "2026-11-20",
+  "roles": {
+    "manager": {
+      "name": "Alex Kim",
+      "title": "Studio manager",
+      "modules": [
+        "projects",
+        "clients",
+        "finance",
+        "hiring",
+        "sales"
+      ]
+    },
+    "editor": {
+      "name": "Sam Taylor",
+      "title": "Editor",
+      "modules": [
+        "projects",
+        "clients"
+      ]
+    }
+  },
+  "attention": [
+    {
+      "id": "A1",
+      "title": "Approve final homepage direction",
+      "area": "Projects",
+      "client": "Acme Studio",
+      "detail": "Due today",
+      "owner": "AK",
+      "waiting": "us"
+    },
+    {
+      "id": "A2",
+      "title": "Invoice INV-204 is 12 days overdue",
+      "area": "Finance",
+      "client": "Acme Studio",
+      "detail": "\u20b91,20,000",
+      "owner": "RS",
+      "waiting": "client"
+    },
+    {
+      "id": "A3",
+      "title": "Send shortlist for Senior Designer",
+      "area": "Hiring",
+      "client": "Internal",
+      "detail": "4 candidates ready",
+      "owner": "JM",
+      "waiting": "us"
+    },
+    {
+      "id": "A4",
+      "title": "Confirm campaign launch date",
+      "area": "Sales",
+      "client": "Northwind Telecom",
+      "detail": "Follow-up today",
+      "owner": "AK",
+      "waiting": "client"
+    },
+    {
+      "id": "A5",
+      "title": "Upload revised product photography",
+      "area": "Projects",
+      "client": "Bloom Skincare",
+      "detail": "2 assets",
+      "owner": "PS",
+      "waiting": "us"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "INV-204",
+      "client": "Acme Studio",
+      "amount": 120000,
+      "status": "overdue"
+    },
+    {
+      "id": "INV-218",
+      "client": "Northwind Telecom",
+      "amount": 240000,
+      "status": "pending"
+    },
+    {
+      "id": "INV-221",
+      "client": "Bloom Skincare",
+      "amount": 85000,
+      "status": "draft"
+    },
+    {
+      "id": "INV-227",
+      "client": "Halo Jewellers",
+      "amount": 35000,
+      "status": "pending"
+    }
+  ],
+  "candidates": [
+    {
+      "name": "Maya Thomas",
+      "role": "Senior Designer",
+      "stage": "Portfolio review"
+    },
+    {
+      "name": "Samir Khan",
+      "role": "Brand Designer",
+      "stage": "Client feedback"
+    },
+    {
+      "name": "Leena Roy",
+      "role": "Account Manager",
+      "stage": "Interview"
+    }
+  ],
+  "clients": [
+    {
+      "name": "Acme Studio",
+      "initial": "A",
+      "contact": "Priya Shah, Marketing Director",
+      "email": "priya@acmestudio.example",
+      "message": "The new homepage direction is close. Could you make the opening headline feel a little more confident and share one option with the revised product photography before our review?",
+      "messageBy": "Priya Shah",
+      "messageWhen": "Yesterday at 4:42 PM",
+      "messageChannel": "Email",
+      "project": "Website refresh",
+      "projectDetail": "Homepage direction due today",
+      "projectProgress": 72,
+      "invoice": "INV-204",
+      "invoiceAmount": "\u20b91,20,000",
+      "invoiceDetail": "12 days overdue",
+      "hiring": "2 candidates",
+      "hiringDetail": "Brand designer shortlist shared",
+      "sales": "\u20b96,50,000",
+      "salesDetail": "Q1 campaign expansion \u00b7 Proposal sent",
+      "since": "Mar 2024",
+      "health": 82,
+      "healthLabel": "Healthy relationship",
+      "messageWaiting": "us",
+      "projectWaiting": "us",
+      "projectOwner": "Alex Kim",
+      "invoiceWaiting": "client",
+      "invoiceMeta": [
+        "Issued 01 Nov",
+        "Due 08 Nov"
+      ],
+      "invoiceNote": "Follow up on payment status during the call.",
+      "hiringWaiting": "client",
+      "hiringPeople": [
+        "MT",
+        "SK"
+      ],
+      "hiringNote": "Awaiting interview feedback",
+      "salesWaiting": "client",
+      "salesMeta": [
+        "Proposal \u00b7 14 Nov",
+        "Follow up today"
+      ],
+      "salesNote": "Decision maker: Priya Shah",
+      "agenda": [
+        [
+          "projects",
+          "Confirm homepage headline and photography",
+          "We owe the client a revised option",
+          "us"
+        ],
+        [
+          "finance",
+          "Check invoice INV-204 payment timeline",
+          "Payment is overdue by 12 days",
+          "client"
+        ],
+        [
+          "hiring",
+          "Get feedback on the designer shortlist",
+          "Two profiles are ready for interview",
+          "client"
+        ],
+        [
+          "sales",
+          "Follow up on the Q1 campaign proposal",
+          "Proposal sent 14 Nov, no decision yet",
+          "client"
+        ]
+      ]
+    },
+    {
+      "name": "Bloom Skincare",
+      "initial": "B",
+      "contact": "Rhea Mehta, Brand Lead",
+      "email": "rhea@bloomskincare.example",
+      "message": "The product photography is looking good. Please share the revised set with the warmer background so we can sign off the collection.",
+      "messageBy": "Rhea Mehta",
+      "messageWhen": "Today at 9:15 AM",
+      "messageChannel": "Email",
+      "project": "Product photography",
+      "projectDetail": "Revised assets need uploading",
+      "projectProgress": 58,
+      "invoice": "INV-221",
+      "invoiceAmount": "\u20b985,000",
+      "invoiceDetail": "Draft invoice",
+      "hiring": "No active candidates",
+      "hiringDetail": "No open hiring request",
+      "sales": "\u20b93,50,000",
+      "salesDetail": "Social content retainer \u00b7 Negotiation",
+      "since": "Aug 2025",
+      "health": 74,
+      "healthLabel": "Stable, needs a reply",
+      "messageWaiting": "us",
+      "projectWaiting": "us",
+      "projectOwner": "Alex Kim",
+      "invoiceWaiting": "us",
+      "invoiceMeta": [
+        "Draft \u00b7 not sent",
+        "Send after sign-off"
+      ],
+      "invoiceNote": "Send the invoice once the collection is signed off.",
+      "hiringWaiting": "none",
+      "hiringStatus": "Nothing open",
+      "hiringPeople": [],
+      "hiringNote": "No open hiring request",
+      "salesWaiting": "client",
+      "salesMeta": [
+        "Negotiation",
+        "Follow up Monday"
+      ],
+      "salesNote": "Decision maker: Rhea Mehta",
+      "agenda": [
+        [
+          "projects",
+          "Share the revised set with the warmer background",
+          "Client is ready to sign off the collection",
+          "us"
+        ],
+        [
+          "finance",
+          "Confirm when to send invoice INV-221",
+          "Draft is ready, not yet sent",
+          "us"
+        ],
+        [
+          "sales",
+          "Check the social content retainer terms",
+          "Negotiation is open",
+          "client"
+        ]
+      ]
+    },
+    {
+      "name": "Northwind Telecom",
+      "initial": "N",
+      "contact": "Dev Malhotra, Growth Lead",
+      "email": "dev@northwind.example",
+      "message": "We can confirm the campaign launch date once the media plan is updated. Please send the revised timeline before our next check-in.",
+      "messageBy": "Dev Malhotra",
+      "messageWhen": "Yesterday at 6:10 PM",
+      "messageChannel": "Email",
+      "project": "Winter campaign",
+      "projectDetail": "Campaign approval \u00b7 22 Nov",
+      "projectProgress": 64,
+      "invoice": "INV-218",
+      "invoiceAmount": "\u20b92,40,000",
+      "invoiceDetail": "Due 28 Nov",
+      "hiring": "1 candidate",
+      "hiringDetail": "Content producer screening",
+      "sales": "\u20b98,20,000",
+      "salesDetail": "Annual brand refresh \u00b7 Discovery",
+      "since": "Jan 2025",
+      "health": 88,
+      "healthLabel": "Healthy relationship",
+      "messageWaiting": "us",
+      "projectWaiting": "client",
+      "projectOwner": "Priya S.",
+      "invoiceWaiting": "client",
+      "invoiceMeta": [
+        "Pending",
+        "Due 28 Nov"
+      ],
+      "invoiceNote": "Invoice INV-218 is not yet paid.",
+      "hiringWaiting": "us",
+      "hiringPeople": [
+        "CP"
+      ],
+      "hiringNote": "Screening in progress",
+      "salesWaiting": "us",
+      "salesMeta": [
+        "Discovery",
+        "Book discovery call"
+      ],
+      "salesNote": "Decision maker: Dev Malhotra",
+      "agenda": [
+        [
+          "projects",
+          "Send the revised campaign timeline",
+          "They will confirm the launch date after this",
+          "us"
+        ],
+        [
+          "projects",
+          "Get campaign approval before 22 Nov",
+          "Creative is in client review",
+          "client"
+        ],
+        [
+          "finance",
+          "Remind them invoice INV-218 is due 28 Nov",
+          "Payment pending",
+          "client"
+        ],
+        [
+          "sales",
+          "Book the brand refresh discovery call",
+          "Next step in the pipeline",
+          "us"
+        ]
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Website refresh",
+      "description": "Homepage and product pages",
+      "client": "Acme Studio",
+      "owner": "Alex Kim",
+      "status": "In progress",
+      "milestone": "Homepage direction \u00b7 Today"
+    },
+    {
+      "name": "Winter campaign",
+      "description": "Creative and rollout",
+      "client": "Northwind Telecom",
+      "owner": "Priya S.",
+      "status": "Client review",
+      "milestone": "Campaign approval \u00b7 22 Nov"
+    },
+    {
+      "name": "Product photography",
+      "description": "New product collection",
+      "client": "Bloom Skincare",
+      "owner": "Alex Kim",
+      "status": "In progress",
+      "milestone": "Upload revised assets \u00b7 Today"
+    }
+  ],
+  "opportunities": [
+    {
+      "name": "Q1 campaign expansion",
+      "description": "Integrated campaign",
+      "client": "Acme Studio",
+      "value": 650000,
+      "stage": "Proposal sent",
+      "nextAction": "Follow up today",
+      "waiting": "client"
+    },
+    {
+      "name": "Annual brand refresh",
+      "description": "Strategy and identity",
+      "client": "Northwind Telecom",
+      "value": 820000,
+      "stage": "Discovery",
+      "nextAction": "Book discovery call",
+      "waiting": "us"
+    },
+    {
+      "name": "Social content retainer",
+      "description": "6-month engagement",
+      "client": "Bloom Skincare",
+      "value": 350000,
+      "stage": "Negotiation",
+      "nextAction": "Share revised scope",
+      "waiting": "us"
+    }
+  ]
+}
