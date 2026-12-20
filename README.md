@@ -2,6 +2,8 @@
 
 A responsive studio operations workspace that brings **Projects, Clients, Finance, Hiring and Sales** into one consistent interface. Built from scratch with HTML, CSS and JavaScript; no build step or backend is required.
 
+Deployment : https://prachi3761.github.io/Five-Apps-One-Home
+
 ## Product decisions
 
 - **One home:** the Home screen combines cross-team priorities, outstanding client actions, studio-owned actions and a pulse from each workspace.
