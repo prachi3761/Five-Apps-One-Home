@@ -45,8 +45,4 @@ This is a self-contained frontend prototype with clearly fictional sample data a
 
 I used an AI assistant to help structure the product requirements, draft sample interface content and implement/refine responsive HTML, CSS and JavaScript. I reviewed the information architecture and interaction requirements, and the sample data is fictional.
 
-## Deployment
 
-Live site: _add your URL here after deploying_.
-
-Deploy this folder as a static site on GitHub Pages, Netlify or Vercel. For GitHub Pages, choose **Deploy from a branch**, branch `main`, folder `/ (root)`.
